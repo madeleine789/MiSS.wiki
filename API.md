@@ -1,0 +1,3 @@
+API powinno pozwalać użytkownikowi na wczytanie opisu grafu, wczytanie bieżącego stanu grafu (rozkładu prawdopodobieństwa wystąpienia intruza w poszczególnych miejscach).
+
+Komunikacja z użytkownikiem API realizowana jest w oparciu o zdarzenia - użytkownik musi zapewnić funkcję wybierającą kolejną akcję robota, wywoływaną przez system w momencie zakończenia akcji poprzedniej. Dostępne akcje to przejście sąsiedniego wierzchołka grafu lub odczekanie określonego czasu.
