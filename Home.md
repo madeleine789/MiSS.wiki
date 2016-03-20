@@ -3,3 +3,4 @@
 * [[Opis problemu i cel projektu]]
 * [[Założenia]]
 * [[Algorytm propagacji prawdopodobieństwa]]
+* [[API]]
