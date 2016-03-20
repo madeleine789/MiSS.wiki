@@ -1,5 +1,3 @@
-## Założenia
-
 Aby przeprowadzić symulację, konieczne są dane dotyczące rozkładu pomieszczeń, drzwi i odległości między nimi, a także mechanizm przemieszczania się ochroniarzy. Poniżej przedstawiono opis danych wejściowych i wyjściowych, czyli rozkładu prawdopodobieństwa wystąpienia intruza w zależności od czasu.
 
 ### Dane wejściowe statyczne - opis budynku
